@@ -11,13 +11,13 @@ export const studiesSchema = z.strictObject({
 })
 export const costSchema = z.strictObject({
   projectType: z.enum(['ai_pilot', 'single_release', 'multi_workflow', 'unsure'])
-    .describe('Type of project to compare with published pricing. Choose "unsure" if the scope is undecided.'),
-  scopeNotes: field(2000).describe('Briefly describe the workflows and integrations to price, e.g. "Sync orders with our CRM". Omit personal data.'),
-  timeline: field(120).describe('Preferred delivery window in plain text, e.g. "within 8 weeks". This is a request, not a commitment.')
+    .describe('Project category, or "unsure" if undecided. This is context only and does not change the returned published pricing.'),
+  scopeNotes: field(2000).describe('Describe the workflows and integrations, e.g. "Sync orders with our CRM". Omit personal data. These notes are context only and do not change the returned published pricing.'),
+  timeline: field(120).describe('Preferred delivery window in plain text, e.g. "within 8 weeks". This is context only and does not change the returned published pricing or guarantee delivery.')
 }).partial()
 export const quoteSchema = z.strictObject({
   name: field(100).describe('Name of the person requesting the quote, e.g. "Alex Lee".'),
-  email: field(254).pipe(z.email()).describe('Email address for replies to the quote request, e.g. "alex@example.com".'),
+  email: field(254).pipe(z.email()).describe('Email address for replies to the quote request, e.g. "test@example.invalid".'),
   company: field(150).optional().describe('Name of the organization requesting the quote. Omit for an individual project.'),
   brief: field(4000).describe('Describe the project goals, required features and expected deliverables in plain text.'),
   budget: field(100).optional().describe('Approximate project budget as an amount or range with currency, e.g. "USD 10,000–15,000".'),

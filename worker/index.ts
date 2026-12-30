@@ -112,7 +112,7 @@ async function serve(request: Request, env: Env, ctx: ExecutionContext, headers:
 
   let retry = 0
   const handler = createMcpHandler(() => {
-    const server = new McpServer({ name: 'radicalloop', version: '1.0.0' }, {
+    const server = new McpServer({ name: 'radicalloop', version: '1.0.2' }, {
       instructions: 'Cite sources. Never infer results or stacks. Confirm consent before submitting contact details.'
     })
     server.registerTool('get_services', {
