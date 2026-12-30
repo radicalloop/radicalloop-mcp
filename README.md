@@ -2,6 +2,8 @@
 
 Explore RadicalLoop’s software and AI engineering services, browse case studies, check published pricing, and request a quote.
 
+[Source code](https://github.com/radicalloop/radicalloop-mcp) · [Registry manifest](server.json)
+
 Connect an MCP client over Streamable HTTP at **https://mcp.radicalloop.com/mcp**. No API key is required. For Cline CLI, run
 
 ```sh
