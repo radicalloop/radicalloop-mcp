@@ -1,0 +1,6 @@
+{
+  "terms": "The two-week AI Pilot Sprint costs $4,900. If you continue into a build, we credit that fee toward it. For a software project, we agree on a price for the release after scoping it with you.",
+  "scope": "In two weeks we build one regulated workflow as a guarded agent, test it against a golden eval set built from your own cases, and hand you an accuracy, cost and latency scorecard with a clear go or no-go for production. The $4,900 is credited toward the build if you go ahead. You own the code and the eval suite.",
+  "build": "Fixed-scope builds and partnerships from $15k+. Already have a defined, funded build? Skip the pilot and scope it directly. Unsure where to start? Share the problem and we will help scope the next step.",
+  "sourceUrl": "https://www.radicalloop.com/"
+}

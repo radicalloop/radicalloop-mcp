@@ -1,0 +1,79 @@
+[
+  {
+    "title": "AI agents that run real workflows, not demos.",
+    "summary": "Custom AI agent development: production agents with RAG, human approvals, evaluation and audit logs. Built by a senior team in India. You own the code.",
+    "sourceUrl": "https://www.radicalloop.com/services/ai-agents",
+    "included": [
+      "Agent workflow architecture",
+      "RAG / retrieval pipeline",
+      "Tool integrations and permission model",
+      "Evaluation dataset and regression checks",
+      "Production deployment and monitoring handoff"
+    ]
+  },
+  {
+    "title": "AI voice agents that answer, book, and hand off.",
+    "summary": "Custom AI voice agent development for inbound support, AI receptionists, booking and after-hours calls, on your phone line and systems. You own the code.",
+    "sourceUrl": "https://www.radicalloop.com/services/voice-agents",
+    "included": [
+      "Call-flow map with allowed actions and handoff rules",
+      "Agent connected to the agreed phone number, calendar, and CRM",
+      "Transcripts, call summaries, and a human handoff path",
+      "Evaluation cases and a written go or no-go decision",
+      "Source code, prompts, and documentation you own"
+    ]
+  },
+  {
+    "title": "RAG development services",
+    "summary": "Retrieval augmented generation development: parsing, hybrid retrieval, reranking, cited answers and evaluation, deployed in your cloud or on-prem.",
+    "sourceUrl": "https://www.radicalloop.com/services/rag-development",
+    "included": [
+      "Source inventory",
+      "Golden question set",
+      "Working retrieval prototype on your real data",
+      "Written assessment of accuracy and gaps",
+      "Ingestion and sync jobs",
+      "Retrieval and reranking service",
+      "Answer API or UI with citations",
+      "Evaluation suite",
+      "Deployment in the agreed environment",
+      "Logs, monitoring and handoff documentation"
+    ]
+  },
+  {
+    "title": "Data pipelines that make operations visible in real time.",
+    "summary": "Build real-time pipelines, multi-tenant data platforms, event-driven backends, and operational dashboards that replace spreadsheet-driven work.",
+    "sourceUrl": "https://www.radicalloop.com/services/data-pipelines",
+    "included": [
+      "Reference architecture and data map",
+      "Kafka / queue / event pipeline implementation",
+      "PostgreSQL, MongoDB, or warehouse model",
+      "Monitoring, alerts, and runbooks",
+      "Admin dashboards and data-quality checks"
+    ]
+  },
+  {
+    "title": "Senior-led product engineering from MVP to enterprise platform.",
+    "summary": "Senior-led product engineering for SaaS platforms, MVPs, and internal tools across web, mobile, and desktop.",
+    "sourceUrl": "https://www.radicalloop.com/services/product-engineering",
+    "included": [
+      "Product scope and release plan",
+      "UX flows and full-stack implementation across web, mobile, and desktop",
+      "Authentication, roles, admin, and reporting",
+      "Test coverage and QA checklist",
+      "Deployment, documentation, and handoff"
+    ]
+  },
+  {
+    "title": "Compliance AI for documents, claims, and review workflows.",
+    "summary": "Compliance AI for pharma MLR, regulated documents, citation checks, and audit-ready review where hallucinations are not acceptable.",
+    "sourceUrl": "https://www.radicalloop.com/services/compliance-ai",
+    "included": [
+      "Document ingestion and extraction pipeline",
+      "Citation / source validation engine",
+      "Reviewer workspace and workflow states",
+      "Audit trail and compliance reporting",
+      "Security, DPA, and deployment documentation"
+    ]
+  }
+]

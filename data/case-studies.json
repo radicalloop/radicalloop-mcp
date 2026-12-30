@@ -1,0 +1,212 @@
+[
+  {
+    "title": "How we built VeroMLR for pharma review teams",
+    "summary": "How RadicalLoop built VeroMLR to connect pharmaceutical claims, charts and images to cited study data and keep incomplete checks visible to reviewers.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/vero",
+    "stack": null,
+    "outcomes": [
+      "Reviewers can compare highlighted claims with cited passages and table rows without losing their place in the artwork.",
+      "Authors can see which text, chart or image needs a change and why.",
+      "Teams can distinguish pages that need manual inspection from completed checks with no findings."
+    ]
+  },
+  {
+    "title": "Building Wize Contacts: a multi-tenant, Gmail-synced SaaS",
+    "summary": "How RadicalLoop built Wize Contacts end to end: multi-tenant workspaces, Google sign-in, Gmail sync and export, without CRM bloat. You own the code.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/wizecontacts",
+    "stack": null,
+    "outcomes": [
+      "Wize Contacts is live, with a public marketing site and app sign-in.",
+      "Teams can work in shared workspaces, sync Gmail per workspace, and export their data.",
+      "The client owns the product we built."
+    ]
+  },
+  {
+    "title": "Votion",
+    "summary": "How RadicalLoop built Votion, a React Native live polling app with real-time voting, Live Activities on the Dynamic Island, and an Android overlay.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/votion",
+    "stack": "React Native, Expo, Swift (ActivityKit), NestJS, PostgreSQL, Socket.IO, RevenueCat, Stripe Connect",
+    "outcomes": [
+      "Native iOS and Android live polling app shipped from one React Native codebase, live on Google Play",
+      "Swift Live Activity extension: poll, countdown, and voting in the Dynamic Island through App Intents, plus creator controls to launch, close, and reveal",
+      "Native Android floating overlay so viewers vote on top of TikTok, Instagram, YouTube, and Twitch without leaving the stream",
+      "Real-time voting over Socket.IO with optimistic updates and server-authoritative timers and totals",
+      "Server-side Gem ledger with RevenueCat in-app purchases, reconciliation, and Stripe Connect payouts to creators in euros",
+      "Admin console for users, polls, the ledger, settlements, payouts, and earnings disputes",
+      "English, Italian, and Spanish from launch, with a documented design system behind every screen"
+    ]
+  },
+  {
+    "title": "Geen.ai",
+    "summary": "Up to 50% cost reduction in health-service navigation. Healthcare navigation is broken. In Italy alone, 5.8 million people gave up on medical visits in 2024 due to waiting lists or costs, nearly 10% of the population. Three in ten hospitalizations could have been avoided with better routing to territorial services. And companies watch only 5% of corporate welfare budgets get used for health and prevention.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/geen-ai",
+    "stack": null,
+    "outcomes": [
+      "Natural-language triage routing people to the most appropriate care service",
+      "Up to 50% cost reduction for companies activating the navigation layer",
+      "More appropriate access and reduced load on clinical staff for healthcare providers",
+      "Trusted by enterprises and public healthcare organizations in Italy"
+    ]
+  },
+  {
+    "title": "Qontica",
+    "summary": "How RadicalLoop built Qontica: an LLM reads the trial balance, a deterministic engine does the math, and every number in the report traces back to the source.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/qontica",
+    "stack": null,
+    "outcomes": [
+      "Trial balance PDFs from any ERP parsed automatically, eliminating hours of data entry",
+      "Every figure deterministic and traceable to its source, with zero hallucinated numbers",
+      "Automated reclassification, KPIs, and sector benchmarking",
+      "Monthly budgets, industrial plans, and statutory crisis-alert dashboards (art. 2086 c.c., DSCR)",
+      "Multi-tenant isolation with EU data residency, GDPR compliant"
+    ]
+  },
+  {
+    "title": "Prem AI",
+    "summary": "Private, verifiable AI trusted by healthcare, financial, and government institutions. Prem is building private superintelligence: sovereign AI infrastructure that lets regulated institutions run frontier AI without their data ever leaving their perimeter. The ecosystem spans Fluso, a private AI workspace with compounding memory and 50+ connectors, and the Confidential API: multi-modal private inference (LLMs, vision-language models, voice transcription) secured by verifiable end-to-end encryption.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/prem-ai",
+    "stack": null,
+    "outcomes": [
+      "Private multi-modal inference (LLMs, VLMs, and voice) secured by verifiable end-to-end encryption",
+      "Sovereign deployments inside the client perimeter, including fully offline environments",
+      "Inference in volatile memory, so data never touches a disk",
+      "Hardware-signed audit proofs for every interaction",
+      "Serving healthcare, financial, and government institutions across EU and North America"
+    ]
+  },
+  {
+    "title": "Kosuke",
+    "summary": "Kosuke case study on agent workflows and sandbox orchestration for previewing code changes before pull request review.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/kosuke",
+    "stack": null,
+    "outcomes": [
+      "Live sandbox preview for every AI-generated change: a preview, not a promise",
+      "30+ supported stacks across frontend, backend, mobile, and data",
+      "Agents adopt each repo's conventions automatically (structure, components, house rules)",
+      "Parallel agent execution in isolated cloud environments (Dev Mode)",
+      "Designed for SOC 2, GDPR, and HIPAA standards with BYOK, so no vendor lock-in on models"
+    ]
+  },
+  {
+    "title": "Mindbase",
+    "summary": "100% local AI: zero data ever leaves the client's perimeter. Mindbase delivers AI that is 100% private: models installed entirely on-premise, on a plug & play dedicated server, designed so even small firms without internal IT infrastructure can run serious AI. No data ever leaves the perimeter, nothing is sent to external clouds, and the system works even without internet.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/mindbase",
+    "stack": null,
+    "outcomes": [
+      "100% local inference: zero data leaves the client perimeter, works fully offline",
+      "Plug & play on-prem server, viable even for small firms without internal IT",
+      "Document intelligence across client archives: edit, draft, extract, summarize",
+      "Specialized medical AI: radiology, dermatology, ophthalmology, digital pathology",
+      "GDPR & EU AI Act compliant by design"
+    ]
+  },
+  {
+    "title": "Grand.io",
+    "summary": "Five disconnected compliance tools unified into one platform. Regulatory compliance is a massive, growing cost for financial institutions: banks globally spend over $270 billion a year on it, with 10–15% of staff dedicated to compliance work. In the EU alone, a mid-sized institution has to track 600+ legislative initiatives to keep a full view of its obligations.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/grand-io",
+    "stack": null,
+    "outcomes": [
+      "Unified 5 previously-separate tools (Articles, Agreements, Policies, Documents, Tasks) into one platform",
+      "AI-enabled semantic search across 30,000+ EU financial regulation documents",
+      "Near real-time visibility into regulatory changes instead of manual monthly tracking",
+      "Automated self-assessment surveys rolling up into compliance dashboards",
+      "Full document lifecycle (create, edit, sign, version, access control) in a single platform"
+    ]
+  },
+  {
+    "title": "EventSured",
+    "summary": "Quote calculations automated, from hours of underwriting to minutes. EventSured is a US-based events insurance company offering event liability coverage for private, business, sporting, and social outings. But when we first engaged, their entire operation was offline: paper-based quoting, manual data entry, and ACT CRM for lead management. Every quote required staff to manually calculate complex insurance logic. Documents were scattered. Claims processing was slow.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/eventsured",
+    "stack": "Laravel, React, MySQL, AWS, Microservice Architecture",
+    "outcomes": [
+      "Replaced ACT CRM with a custom CRM tailored to insurance workflows",
+      "Insurance applications processed 3x faster than the manual workflow",
+      "Custom CRM for Interactive Promotions Group, a Foresite division, automated 70% of manual data entry",
+      "Complex quote calculations automated, from hours to minutes",
+      "Customer/contact management, email marketing, lead tracking in one platform",
+      "Microservice architecture on AWS handling growing policy volume",
+      "Seamless integration with insurer backend systems for straight-through processing",
+      "Platform was part of Foresite Sports' acquisition by Jencap Group in 2024",
+      "Ongoing engineering partnership with Jencap post-acquisition"
+    ]
+  },
+  {
+    "title": "Amsyst",
+    "summary": "Real-time asset tracking across industrial facilities. Amsyst manages equipment, staff, vehicles, and facilities for industrial enterprises across global locations. The client had an outdated asset center that was barely being used, and their physical operations were becoming increasingly disorganized. Assets spread across continents, no real-time visibility, manual tracking via pen-and-paper sign-in sheets, and the enterprise was losing control.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/amsyst",
+    "stack": "Angular, Symfony, MySQL, AgGrid, RFID middleware, GPS tracking",
+    "outcomes": [
+      "Ghost assets identified and eliminated, with no more paying tax/insurance on non-existent equipment",
+      "Real-time visibility into equipment location, status, and utilization across global facilities",
+      "Automated preventive maintenance scheduling with integrated CMMS",
+      "Multiple tracking methods (barcode, QR, RFID, NFC, GPS) for different asset classes",
+      "Unified agent for Windows, macOS, and Linux asset discovery",
+      "Centralized asset register replacing 12+ manual processes and spreadsheets"
+    ]
+  },
+  {
+    "title": "Upside",
+    "summary": "End-to-end property transaction platform. The property buying and selling experience is fragmented. Buyers, sellers, brokers, and agents operate in silos with different tools, inconsistent data, and no shared workflow. Upside needed a platform that could unify all stakeholders on a single transaction timeline, making the process transparent, efficient, and trustworthy.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/upside",
+    "stack": "React, Node.js, PostgreSQL, AWS",
+    "outcomes": [
+      "Unified marketplace connecting buyers, sellers, brokers, and agents",
+      "Shared transaction timeline with automated notifications and document management",
+      "Broker dashboard with real-time pipeline visibility and deal velocity metrics",
+      "Consumer-grade interface for property buyers and sellers",
+      "End-to-end lifecycle management from listing to closing"
+    ]
+  },
+  {
+    "title": "FibreStream",
+    "summary": "Scaled to 100,000+ condo units with zero downtime. FibreStream is a Canadian internet service provider delivering fibre-optic connectivity to condo buildings across Toronto, Ottawa, and Metro Vancouver. Growing past tens of thousands of subscribers, they needed an end-to-end platform covering customer sign-ups, billing, network provisioning, and support. They wanted it to feel like a modern consumer product, not a legacy telecom portal.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/fibrestream",
+    "stack": null,
+    "outcomes": [
+      "Scaled operations to over 100,000 condo units with zero downtime",
+      "Powered the launch of Canada's first 5000 Mbps residential internet package with instant digital onboarding",
+      "Bulk provisioning turned entire new buildings into active subscribers in hours, not weeks",
+      "No-contract onboarding with real-time service activation",
+      "Platform integrated seamlessly through FibreStream's acquisition by Beanfield Metroconnect"
+    ]
+  },
+  {
+    "title": "BrioHR",
+    "summary": "Unified performance reviews and workforce reporting for a multi-tenant HRMS. BrioHR is an all-in-one HR management and payroll platform built for small and medium enterprises, with customers across Malaysia, Indonesia, the Philippines, and other Southeast Asian markets. The platform covers recruitment and applicant tracking, onboarding, core HR records, leave and attendance, payroll, and performance management, replacing the spreadsheet-and-email sprawl most growing companies default to.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/briohr",
+    "stack": "React, Next.js, NestJS",
+    "outcomes": [
+      "Structured performance review cycles — goal-setting, check-ins, and manager evaluations — replacing spreadsheet- and email-based appraisals",
+      "Centralized HR reporting dashboard unifying payroll, leave, attendance, and employee data into a single workforce view",
+      "Built as a native extension of BrioHR's existing multi-tenant HRMS, with tenant data isolation preserved",
+      "Delivered by a 3-engineer team over a 6-month engagement",
+      "Shipped as part of BrioHR's core platform, used by SMEs across Southeast Asia"
+    ]
+  },
+  {
+    "title": "LearnSkin",
+    "summary": "End-to-end CME platform for dermatology and integrative-medicine professionals. LearnSkin (learnskin.com) is a continuing-medical-education platform run by LearnHealth Inc., built for healthcare professionals who specialize in dermatology and integrative medicine. The platform brings together CME-accredited courses, multi-module certificate programs, live conferences, a practitioner directory, articles, podcasts, and micro-courses, all behind one roof.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/learnskin",
+    "stack": "React, Next.js",
+    "outcomes": [
+      "Unified CME platform bringing courses, certificate programs, live conferences, a practitioner directory, articles, and podcasts into one experience",
+      "Multi-module certificate programs with tracked progress and CME credit accrual, including a 32-module / 66-hour flagship program",
+      "Practitioner and member accounts with cross-device progress and credential management",
+      "Admin tooling for course content, faculty profiles, conference pages, and directory management",
+      "Built and shipped by a 2-engineer team over 6 months"
+    ]
+  },
+  {
+    "title": "DinkBank",
+    "summary": "Single source of truth for pickleball prize money, contracts, and player earnings. DinkBank (dinkbank.com) is a data and analytics platform that tracks professional pickleball earnings across the three major pro tours: the PPA Tour, Major League Pickleball (MLP), and the APP Tour. The platform brings together prize money, player contracts, and season-long performance into one place, so fans, players, and analysts can see where the money flows and who's earning what.",
+    "sourceUrl": "https://www.radicalloop.com/case-studies/dinkbank",
+    "stack": "Next.js, PostgreSQL",
+    "outcomes": [
+      "Unified earnings data across PPA, MLP, and APP tours into a single platform with an earnings leaderboard, player profiles, and event tracking",
+      "Player pages with prize-money and contract-tier data across all three major pro tours",
+      "Data ingestion pipelines for prize money, contracts, and season-long performance",
+      "Methodology and data-source pages that make the numbers verifiable rather than a black box",
+      "Built and shipped by a 2-engineer + 1-QA team over 3 months"
+    ]
+  }
+]

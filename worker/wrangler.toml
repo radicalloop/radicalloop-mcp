@@ -1,0 +1,42 @@
+name = "your-mcp-worker"
+main = "index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+preview_urls = false
+# Add your own custom domain route here.
+
+[observability]
+enabled = true
+
+[vars]
+QUOTE_TOOL_ENABLED = "false"
+QUOTE_RETENTION_DAYS = "90"
+QUOTE_DAILY_LIMIT = "100"
+ASSISTANT_CIDRS = ""
+ASSISTANT_QUOTES_PER_HOUR = "20"
+MAIL_FROM = "YOUR_VERIFIED_SENDER"
+MCP_ORIGINS = "https://example.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "radicalloop-quotes"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[send_email]]
+name = "EMAIL"
+allowed_sender_addresses = ["YOUR_VERIFIED_SENDER"]
+destination_address = "YOUR_VERIFIED_RECIPIENT"
+
+[[ratelimits]]
+name = "REQUESTS"
+namespace_id = "1001"
+simple = { limit = 30, period = 60 }
+
+[[ratelimits]]
+name = "ASSISTANTS"
+namespace_id = "1002"
+simple = { limit = 120, period = 60 }
+
+[triggers]
+crons = ["15 2 * * *"]
