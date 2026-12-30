@@ -3,8 +3,15 @@
   "name": "com.radicalloop/radicalloop",
   "description": "Explore RadicalLoop services and case studies, check project pricing and request a quote.",
   "title": "RadicalLoop",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.radicalloop.com",
+  "icons": [
+    {
+      "src": "https://www.radicalloop.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

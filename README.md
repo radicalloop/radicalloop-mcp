@@ -1,5 +1,7 @@
 # RadicalLoop MCP server
 
+[![mcptry](https://mcptry.com/badge/com.radicalloop/radicalloop)](https://mcptry.com/servers/com.radicalloop/radicalloop)
+
 Explore RadicalLoop’s software and AI engineering services, browse case studies, check published pricing, and request a quote.
 
 [Source code](https://github.com/radicalloop/radicalloop-mcp) · [Registry manifest](server.json)

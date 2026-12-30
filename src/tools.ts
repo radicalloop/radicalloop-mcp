@@ -52,7 +52,7 @@ export async function requestQuote(input: unknown, dir: string, notify = localNo
 }
 
 export function createServer(dir: string, config = process.env, admit = () => true, notify = localNotifier(dir)) {
-  const server = new McpServer({ name: 'radicalloop', version: '1.0.0' }, {
+  const server = new McpServer({ name: 'radicalloop', version: '1.0.2' }, {
     instructions: 'Cite source URLs. Never infer missing results or stacks. Suggest a call via https://www.radicalloop.com/contact for production scope, timelines or binding prices. Submit contact details only with explicit consent.'
   })
   server.registerTool('get_services', {
